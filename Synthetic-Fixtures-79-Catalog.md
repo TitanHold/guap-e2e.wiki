@@ -14,7 +14,7 @@ Every test fixture is synthesized deterministically in Rust with authentic binar
 | **`artifacts/`** | Windows execution & PnP artifacts | Uncompressed `SCCA v30` Prefetch, compressed `MAM\x04` Prefetch, `[MS-SHLLINK]` `.lnk`, `CFBF` + `DestList v4` `.automaticDestinations-ms`, `setupapi.dev.log` |
 | **`crash/`** | Crash & posture artifacts | 4-stream `MDMP` `memory.dmp`, UTF-16LE `Report.wer`, `CBS.log`, `wmi_posture.json` |
 | **`browser/`** | Multi-browser & carved media | EXIF `II*\0` JPEG, `fMP4`/`m4s` media segments, Firefox `cache2`/`places.sqlite`/`cookies.sqlite`/`formhistory.sqlite`/`.jsonlz4`, Safari `Cache.db`/`History.db`/`Bookmarks.plist`, Opera `dcache4.url`/SimpleCache |
-| **`mail/`, `wpd/`, `winctl/`, `net/`** | Mail, WPD, control & network | `outlook.NK2`, MS-CFB `sample_attachment.msg`, EML, `wpd_device_tree.json`, 256-byte VESA EDID 1.4 + CEA-861, NirCmd/AdvancedRun/Audio mocks, 13-packet IPv4+L4 checksummed PCAP, 802.11 RadioTap beacon PCAP, WLAN/BLE mock JSON |
+| **`mail/`, `wpd/`, `winctl/`, `net/`** | Mail, WPD, control & network | `outlook.NK2`, MS-CFB `sample_attachment.msg`, EML, `wpd_device_tree.json`, 256-byte VESA EDID 1.4 + CEA-861, Script/Launch/Audio mocks, 13-packet IPv4+L4 checksummed PCAP, 802.11 RadioTap beacon PCAP, WLAN/BLE mock JSON |
 | **`sys_fs/`** | PE/.NET & filesystem/data | PE32 DLL with exports & 3-level `.rsrc`, PE32+ `.NET` EXE (`BSJB` `#~`), `usnjrnl_j.bin` (`USN_RECORD_V2`), mod-256 checksummed ATA SMART `.bin`, CSV/TSV/HTML/VCF/JSONL datasets (including CWE-1236 formula probes) |
 
 ---

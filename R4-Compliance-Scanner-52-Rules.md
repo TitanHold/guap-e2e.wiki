@@ -18,5 +18,5 @@
 
 - **Credential & Plaintext Secret Prohibitions (`R4-CRED-01..02`, `R4-API-CRED-01..06`)**: Blocks `cred2rust`, password/secret dumping, `CryptUnprotectData`, `VaultEnumerateItems`, `CredEnumerateW`, `LsaRetrievePrivateData`, `WLAN_PROFILE_GET_PLAINTEXT_KEY` (`0x0000_0004`), and unredacted `<keyMaterial>`.
 - **Injection & API Hooking Prohibitions (`R4-INJ-01..04`)**: Blocks `CreateRemoteThread`, `NtCreateThreadEx`, `QueueUserAPC`, external-DLL `SetWindowsHookExW`, Detours/minhook/IAT patching, and `RunAsDate`.
-- **Retired Legacy Tool Exclusions (`R4-LEGACY-01..39`)**: Verifies zero re-introduction of any of the 39 permanently excluded legacy NirSoft utilities.
+- **Retired Legacy Tool Exclusions (`R4-LEGACY-01..39`)**: Verifies zero re-introduction of any of the 39 permanently excluded legacy Windows utilities.
 - **`R4-BASELINE-CHROME`**: Tracks documented pre-existing classification-only references without permitting regressions.
