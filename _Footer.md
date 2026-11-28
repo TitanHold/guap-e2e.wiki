@@ -1,1 +1,1 @@
-**guap-e2e** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 4 Crates • 79 Fixtures • 360 M6 Checks • 52 R4 Rules • Rust 2024 Edition • Apache-2.0 License • [Repository](https://github.com/adpaolucci/guap-e2e)
+**guap-e2e** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 4 Crates • 79 Fixtures • 360 M6 Checks • 56 R4 Rules • Rust 2024 Edition (`1.89+`) • Apache-2.0 License • [Repository](https://github.com/adpaolucci/guap-e2e)

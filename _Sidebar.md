@@ -6,7 +6,7 @@
 ### Verification & Compliance
 - [Synthetic Fixtures (79 Catalog)](Synthetic-Fixtures-79-Catalog)
 - [Four-Tier 360-Check Matrix](Four-Tier-360-Check-Matrix)
-- [R4 Compliance Scanner (52 Rules)](R4-Compliance-Scanner-52-Rules)
+- [R4 Compliance Scanner (56 Rules)](R4-Compliance-Scanner)
 - [CLI Reference & `TEST_READY.md` Gate](CLI-Reference-and-TEST-READY-Gate)
 
 ---
