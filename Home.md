@@ -1,5 +1,8 @@
 # `guap-e2e` Project Wiki
 
+> [!WARNING]
+> **Status: Active Development — Not Ready for Public Use.** GUAP and `guap-e2e` are currently under active development; APIs, CLI flags, profiles, and packaging formats are subject to change and are not yet ready for production or public use.
+
 Welcome to the official documentation hub for **`guap-e2e`** — the standalone cross-workspace **4-Tier opaque-box E2E verification harness, deterministic synthetic fixture generator (79 fixtures), and automated 56-rule R4 compliance scanner** covering all **13 public GUAP code workspaces**.
 
 - **Repository:** <https://github.com/adpaolucci/guap-e2e>
@@ -26,3 +29,12 @@ Welcome to the official documentation hub for **`guap-e2e`** — the standalone 
 - **[R4 Compliance Scanner (56 Rules)](R4-Compliance-Scanner)** — The 5 inspection surfaces (PE/ELF/Mach-O, multi-language scripts, AST, CLI/MCP) and 56 prohibition rules (`R4-CRED`, `R4-API-CRED-01..08`, `R4-INJ-01..06`, `R4-LEGACY-01..39`, `R4-BASELINE-CHROME`).
 - **[CLI Reference & `TEST_READY.md` Gate](CLI-Reference-and-TEST-READY-Gate)** — `guap-e2e` CLI options (`--all`, `--tier`, `--r4-check`, `--target`, `--exclude-dir`, `--guap-root`, `--json`, `--write-test-ready`).
 - **[Building, Testing & CI/CD](Building-Testing-and-CI-CD)** — Offline mock test runs, full cross-workspace M6 verification, CodeQL, and Policy G10 releases.
+
+---
+
+## Roadmap (Planned)
+
+See the [GUAP Ecosystem Roadmap](https://github.com/adpaolucci/guap/blob/main/ROADMAP.md) for planned Tier-4 `live-host` & `usb-forensics` verification checks:
+- `target_mode` catalog parity across all `326` MCP tools and `10` domain suites.
+- JSON-RPC `-32003` refusal enforcement under `--profile usb-forensics`.
+- Zero-write evidence integrity checksum verification and `VOLUME_ENCRYPTED` / `HIBERNATION_ACTIVE` / `LIVE_ONLY_SKIPPED` edge-case assertions.
