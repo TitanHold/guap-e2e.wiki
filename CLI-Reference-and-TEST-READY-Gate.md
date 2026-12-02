@@ -9,7 +9,7 @@ cargo run --offline --bin guap-e2e -- [OPTIONS]
 | Flag | Default | Description |
 | :--- | :--- | :--- |
 | `--tier <1\|2\|3\|4>` | *(None)* | Select specific E2E tier(s) to run (repeatable, e.g., `--tier 1 --tier 3`). |
-| `--all` | `false` | Run all 4 E2E tiers (combine with `--r4-check` to run the full 360-check M6 gate). |
+| `--all` | `false` | Run all 4 E2E tiers (combine with `--r4-check` to run the full 396-check M6 gate + 56-rule R4 scan). |
 | `--r4-check` | `false` | Run the automated 56-rule R4 exclusion and compliance scanner across `--guap-root` (PE/ELF/Mach-O binaries, `.rs`/`.py`/`.ps1`/`.sh`/`.c`/`.h`/`.ts`/`.js` sources, AST, CLI & MCP). |
 | `--target <TARGET>` | `all` | Filter to `all`, `guap`, `guap-kit`, `forensics2rust`, `chrome2rust`, `mail2rust`, `mail2mail`, `android2rust`, `winctl2rust`, `net2rust`, `sys2rust`, `fs2rust`, or `robocopy2rust`. |
 | `--exclude-dir <NAME>` | *(None)* | Additional directory name(s) to exclude during R4 scanning (repeatable; also honors `R4_EXCLUDE_DIRS` and `.r4ignore`). |
