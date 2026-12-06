@@ -25,7 +25,7 @@ Welcome to the official documentation hub for **`guap-e2e`** — the standalone 
 
 - **[Architecture](Architecture)** — 4-crate dependency layout (`e2e-fixtures`, `e2e-tiers`, `e2e-r4`, `e2e-runner`) and mock/live execution paths.
 - **[Synthetic Fixtures (79 Catalog)](Synthetic-Fixtures-79-Catalog)** — Complete directory layout covering EVTX, hives, SRUM ESE, Prefetch/LNK/JumpList, browser/media, mail, WPD, PCAP/WLAN, PE/.NET, NTFS/SMART, and 14 corrupt probes.
-- **[Four-Tier 396-Check Matrix](Four-Tier-360-Check-Matrix)** — Breakdown of Tier 1 (`170`), Tier 2 (`170`), Tier 3 (`37`), and Tier 4 (`19`) checks across 34 GUAP feature groups (`236` items).
+- **[Four-Tier 396-Check Matrix](Four-Tier-396-Check-Matrix)** — Breakdown of Tier 1 (`170`), Tier 2 (`170`), Tier 3 (`37`), and Tier 4 (`19`) checks across 34 GUAP feature groups (`236` items).
 - **[R4 Compliance Scanner (56 Rules)](R4-Compliance-Scanner)** — The 5 inspection surfaces (PE/ELF/Mach-O, multi-language scripts, AST, CLI/MCP) and 56 prohibition rules (`R4-CRED`, `R4-API-CRED-01..08`, `R4-INJ-01..06`, `R4-LEGACY-01..39`, `R4-BASELINE-CHROME`).
 - **[CLI Reference & `TEST_READY.md` Gate](CLI-Reference-and-TEST-READY-Gate)** — `guap-e2e` CLI options (`--all`, `--tier`, `--r4-check`, `--target`, `--exclude-dir`, `--guap-root`, `--json`, `--write-test-ready`).
 - **[Building, Testing & CI/CD](Building-Testing-and-CI-CD)** — Offline mock test runs, full cross-workspace M6 verification, CodeQL, and Policy G10 releases.
