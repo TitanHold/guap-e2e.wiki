@@ -12,7 +12,7 @@
 ---
 
 ### Project Links
-- [Main Repository](https://github.com/adpaolucci/guap-e2e)
+- [Main Repository](https://github.com/TitanHold/guap-e2e)
 - [GUAP Ecosystem (`guap.ca`)](https://guap.ca)
-- [Releases & Checksums](https://github.com/adpaolucci/guap-e2e/releases)
-- [Security Advisories](https://github.com/adpaolucci/guap-e2e/security)
+- [Releases & Checksums](https://github.com/TitanHold/guap-e2e/releases)
+- [Security Advisories](https://github.com/TitanHold/guap-e2e/security)

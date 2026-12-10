@@ -5,7 +5,7 @@
 
 Welcome to the official documentation hub for **`guap-e2e`** — the standalone cross-workspace **4-Tier opaque-box E2E verification harness (396 checks), deterministic synthetic fixture generator (79 fixtures), and automated 56-rule R4 compliance scanner (0 violations)** covering all **13 public GUAP code workspaces**.
 
-- **Repository:** <https://github.com/adpaolucci/guap-e2e>
+- **Repository:** <https://github.com/TitanHold/guap-e2e>
 - **Ecosystem Hub:** <https://guap.ca/guap-e2e/>
 - **Workspace Scale:** 4 crates covering all 13 public GUAP code workspaces (`guap`, `guap-kit`, `guap-e2e`, and all 10 domain suites)
 - **License:** Apache-2.0
@@ -34,7 +34,7 @@ Welcome to the official documentation hub for **`guap-e2e`** — the standalone 
 
 ## Roadmap (Planned)
 
-See the [GUAP Ecosystem Roadmap](https://github.com/adpaolucci/guap/blob/main/ROADMAP.md) for planned Tier-4 `live-host` & `usb-forensics` verification checks:
+See the [GUAP Ecosystem Roadmap](https://github.com/TitanHold/guap/blob/main/ROADMAP.md) for planned Tier-4 `live-host` & `usb-forensics` verification checks:
 - `target_mode` catalog parity across all `326` MCP tools and `10` domain suites.
 - JSON-RPC `-32003` refusal enforcement under `--profile usb-forensics`.
 - Zero-write evidence integrity checksum verification and `VOLUME_ENCRYPTED` / `HIBERNATION_ACTIVE` / `LIVE_ONLY_SKIPPED` edge-case assertions.
