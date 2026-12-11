@@ -35,6 +35,6 @@ Welcome to the official documentation hub for **`guap-e2e`** — the standalone 
 ## Roadmap (Planned)
 
 See the [GUAP Ecosystem Roadmap](https://github.com/TitanHold/guap/blob/main/ROADMAP.md) for planned Tier-4 `live-host` & `usb-forensics` verification checks:
-- `target_mode` catalog parity across all `326` MCP tools and `10` domain suites.
+- `target_mode` catalog parity across all `329` MCP tools and `10` domain suites.
 - JSON-RPC `-32003` refusal enforcement under `--profile usb-forensics`.
 - Zero-write evidence integrity checksum verification and `VOLUME_ENCRYPTED` / `HIBERNATION_ACTIVE` / `LIVE_ONLY_SKIPPED` edge-case assertions.
