@@ -1,6 +1,7 @@
 # `guap-e2e` Project Wiki
 
 > [!WARNING]
+> [!WARNING]
 > **Status: Active Development — Not Ready for Public Use.** GUAP and `guap-e2e` are currently under active development; APIs, CLI flags, profiles, and packaging formats are subject to change and are not yet ready for production or public use.
 
 Welcome to the official documentation hub for **`guap-e2e`** — the standalone cross-workspace **4-Tier opaque-box E2E verification harness (396 checks), deterministic synthetic fixture generator (79 fixtures), and automated 56-rule R4 compliance scanner (0 violations)** covering all **13 public GUAP code workspaces**.
