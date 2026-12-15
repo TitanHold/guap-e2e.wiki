@@ -11,6 +11,8 @@ Welcome to the official documentation hub for **`guap-e2e`** — the standalone 
 - **Workspace Scale:** 4 crates covering all 13 public GUAP code workspaces (`guap`, `guap-kit`, `guap-e2e`, and all 10 domain suites)
 - **License:** Apache-2.0
 
+> **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
+
 ---
 
 ## Core Design Goals
